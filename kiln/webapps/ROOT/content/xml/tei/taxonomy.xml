@@ -308,6 +308,9 @@
                     </category>
                     <category xml:id="repositories">
                         <catDesc>Repositories</catDesc>
+                        <category xml:id="bermuda-archives">
+                            <catDesc>Bermuda Archives</catDesc>
+                        </category>
                         <category xml:id="borthwick-institute">
                             <catDesc>Borthwick Institute</catDesc>
                         </category>
@@ -338,6 +341,11 @@
                         <category xml:id="brampton-museum">
                             <catDesc>Brampton Museum</catDesc>
                         </category>
+                            <category xml:id="buckinghamshire-archives">
+                                <catDesc>Buckinghamshire Archives</catDesc>
+                        </category>
+                      
+                        
                         <category xml:id="cambridgeshire-archives">
                             <catDesc>Cambridgeshire Archives</catDesc>
                         </category>
@@ -374,6 +382,9 @@
                         </category>
                         <category xml:id="dulwich-college">
                             <catDesc>Dulwich College</catDesc>
+                        </category>
+                        <category xml:id="eton-college-archives">
+                            <catDesc>Eton College Arhives</catDesc>
                         </category>
                         <category xml:id="durham-cathedral-library">
                             <catDesc>Durham Cathedral Library</catDesc>
@@ -434,6 +445,10 @@
                                     <expan>The London Archives</expan>
                                 </choice>
                             </catDesc>
+                        </category>
+                        
+                        <category xml:id="national-library-of-wales">
+                            <catDesc>National Library of Wales</catDesc>
                         </category>
                         <category xml:id="NRO">
                             <catDesc>
@@ -513,6 +528,9 @@
                         </category>
                         <category xml:id="university-chicago-library">
                             <catDesc>University of Chicago Library</catDesc>
+                        </category>
+                        <category xml:id="warwickshire-record-office">
+                        <catDesc>Warwickshire Record Office</catDesc>
                         </category>
                         <category xml:id="WYAS">
                             <catDesc>West Yorkshire Archive Service</catDesc>
@@ -33786,7 +33804,7 @@ HistBack -->.</ab>
                     <msDesc xml:id="BUASTO">
                         <msIdentifier>
                             <settlement>Aylesbury</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">PR 7 /5/1</idno>
                             <msName>Aston Abbotts Churchwardens' Accounts</msName>
                         </msIdentifier>
@@ -33830,7 +33848,7 @@ HistBack -->.</ab>
                     <msDesc xml:id="BUAYLE">
                         <msIdentifier>
                             <settlement>Aylesbury</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">MS Archd. pprs. Bucks. c.302</idno>
                             <msName>Aylesbury Peculiar Visitation and Court Book</msName>
                         </msIdentifier>
@@ -33855,7 +33873,7 @@ HistBack -->.</ab>
                     <msDesc xml:id="BUCASA">
                         <msIdentifier>
                             <settlement>Aylesbury</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">D-A/C 3</idno>
                             <msName>Act Book of the Court of Commissary of Buckinghamshire</msName>
                         </msIdentifier>
@@ -33891,7 +33909,7 @@ HistBack -->.</ab>
                     <msDesc xml:id="BUCHEW">
                         <msIdentifier>
                             <settlement>Aylesbury</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">PR 249/14/1/13</idno>
                             <msName>High Wycombe</msName>
                         </msIdentifier>
@@ -33937,7 +33955,7 @@ the content checker via Google Drive)
                     <msDesc xml:id="BUCHIC">
                         <msIdentifier>
                             <settlement>Aylesbury</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">D-C/3/52</idno>
                             <msName>Inventory of the Estate of Anthony Cave</msName>
                         </msIdentifier>
@@ -33977,7 +33995,7 @@ rev S-B
                     <msDesc xml:id="BUCKIN">
                         <msIdentifier>
                             <settlement>Aylesbury</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">B-Buc/3/1</idno>
                             <msName>Queen Elizabeth I's Visit to Buckingham</msName>
                         </msIdentifier>
@@ -34019,7 +34037,7 @@ rev S-B
                     <msDesc xml:id="BUDON1">
                         <msIdentifier>
                             <settlement>Warwick</settlement>
-                            <repository>Warwickshire Record Office</repository>
+                            <repository sameAs="#warwickshire-record-office"/>
                             <idno type="shelfmark">CR 895/106</idno>
                             <msName>Sir Edward Don's Household Book</msName>
                         </msIdentifier>
@@ -34079,7 +34097,7 @@ to Performance Traditions -->.</ab>
                     <msDesc xml:id="BUDON2">
                         <msIdentifier>
                             <settlement>Warwick</settlement>
-                            <repository>Warwickshire Record Office</repository>
+                            <repository sameAs="#warwickshire-record-office"/>
                             <idno type="shelfmark">CR 895/45</idno>
                             <msName>Sir Edward Don's Household Book</msName>
                         </msIdentifier>
@@ -34144,7 +34162,7 @@ library in Zotero.
                     <msDesc xml:id="BUEABA">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 62 001</idno>
                             <msName>Eton College Audit Book</msName>
                         </msIdentifier>
@@ -34194,7 +34212,7 @@ through U of T library
                     <msDesc xml:id="BUEABB">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 62 002</idno>
                             <msName>Eton College Audit Book</msName>
                         </msIdentifier>
@@ -34246,7 +34264,7 @@ through U of T library
                     <msDesc xml:id="BUEABC">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 62 003</idno>
                             <msName>Eton College Audit Book 3</msName>
                         </msIdentifier>
@@ -34296,7 +34314,7 @@ through U of T library
                     <msDesc xml:id="BUEABD">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 62 004</idno>
                             <msName>Eton College Audit Book 4</msName>
                         </msIdentifier>
@@ -34347,7 +34365,7 @@ through U of T library
                     <msDesc xml:id="BUEABE">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 62 005</idno>
                             <msName>Eton College Audit Book 5</msName>
                         </msIdentifier>
@@ -34396,7 +34414,7 @@ through U of T library
                     <msDesc xml:id="BUEABF">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 62 009</idno>
                             <msName>Eton College Audit Book 9</msName>
                         </msIdentifier>
@@ -34447,7 +34465,7 @@ through U of T library
                     <msDesc xml:id="BUEARA">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR A 02</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -34499,7 +34517,7 @@ through U of T library
                     <msDesc xml:id="BUEARB">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR A 03</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -34546,7 +34564,7 @@ through U of T library   --></ab>
                     <msDesc xml:id="BUEARC">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR C 04</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -34604,7 +34622,7 @@ through U of T library
                     <msDesc xml:id="BUEARD">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR C 05</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -34653,7 +34671,7 @@ through U of T library
                     <msDesc xml:id="BUEARE">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR C 06</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -34707,7 +34725,7 @@ details here: https://catalogue.etoncollege.com/coll-ob-02
                     <msDesc xml:id="BUEARF">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR D 01</idno>
                             <msName>Eton College Audit Roll</msName>
                         </msIdentifier>
@@ -34744,7 +34762,7 @@ details here: https://catalogue.etoncollege.com/coll-ob-02
                     <msDesc xml:id="BUEARG">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR D 02</idno>
                             <msName>Eton College Audit Roll</msName>
                         </msIdentifier>
@@ -34782,7 +34800,7 @@ details here: https://catalogue.etoncollege.com/coll-ob-02
                     <msDesc xml:id="BUEARH">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR F 01</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -34829,7 +34847,7 @@ through U of T library
                     <msDesc xml:id="BUEARI">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR F 02</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -34879,7 +34897,7 @@ through U of T library
                     <msDesc xml:id="BUEARJ">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR F 03</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -34926,7 +34944,7 @@ through U of T library  --></ab>
                     <msDesc xml:id="BUEARK">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR F 04</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -34975,7 +34993,7 @@ through U of T library
                     <msDesc xml:id="BUEARL">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR F 05</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -35025,7 +35043,7 @@ the dorse</del> -->;; no decoration; attached serially.</ab>
                     <msDesc xml:id="BUEARM">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR F 09</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -35073,7 +35091,7 @@ through U of T library
                     <msDesc xml:id="BUEARN">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR F 10</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -35121,7 +35139,7 @@ through U of T library
                     <msDesc xml:id="BUEARO">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 61 AR F 11</idno>
                             <msName>Eton College Audit Rolls</msName>
                         </msIdentifier>
@@ -35170,7 +35188,7 @@ through U of T library
                     <msDesc xml:id="BUEBAA">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 62 038</idno>
                             <msName>Bursars' Accounts</msName>
                         </msIdentifier>
@@ -35281,7 +35299,7 @@ pdf  --></ab>
                     <msDesc xml:id="BUETCS">
                         <msIdentifier>
                             <settlement>Eton</settlement>
-                            <repository>Eton College Archives</repository>
+                            <repository sameAs="#eton-college-archives"/>
                             <idno type="shelfmark">ECR 60 01 01</idno>
                             <msName>Eton College Statutes</msName>
                         </msIdentifier>
@@ -35332,7 +35350,7 @@ https://catalogue.etoncollege.com/B52719 --> and 'ECR 60 01
                     <msDesc xml:id="BUFSBB">
                         <msIdentifier>
                             <settlement>Aylesbury</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">D-A WE/1</idno>
                             <msName>Archdeacon's Visitation Book</msName>
                         </msIdentifier>
@@ -35375,7 +35393,7 @@ https://catalogue.etoncollege.com/B52719 --> and 'ECR 60 01
                     <msDesc xml:id="BUGMCW">
                         <msIdentifier>
                             <settlement>Aylesbury</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">PR 140/5/1</idno>
                             <msName>All Saints' Churchwardens' Accounts</msName>
                         </msIdentifier>
@@ -35414,7 +35432,7 @@ https://catalogue.etoncollege.com/B52719 --> and 'ECR 60 01
                     <msDesc xml:id="BUHAR1">
                         <msIdentifier>
                             <settlement>Aylesbury</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">D-X_1437/1</idno>
                             <msName>Inventory of Jerome Hampden</msName>
                         </msIdentifier>
@@ -35471,7 +35489,7 @@ de+luton+richard+hampden&amp;pg=PA110&amp;printsec=frontcover
                     <msDesc xml:id="BUHAR2">
                         <msIdentifier>
                             <settlement>Aylesbury</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">D-X_1437/2</idno>
                             <msName>Inventory of Michael Hampden</msName>
                         </msIdentifier>
@@ -35515,7 +35533,7 @@ BUHAR1 -->, and Michael's son, Alexander ('Probate inventories, Hartwell
                     <msDesc xml:id="BUHITC">
                         <msIdentifier>
                             <settlement>Hitchenden</settlement>
-                            <repository>Bishop of Lincoln's Visitation Abstract</repository>
+                            <repository sameAs="TNA"/>
                             <idno type="shelfmark">TNA SP16/274</idno>
                             <msName>Bishop of Lincoln's Visitation Abstract</msName>
                         </msIdentifier>
@@ -35597,7 +35615,7 @@ various members  --> The heading gives the accounting period from
                     <msDesc xml:id="BUSPBL">
                         <msIdentifier>
                             <settlement>Kew</settlement>
-                            <repository>The National Archives</repository>
+                            <repository sameAs="#TNA"/>
                             <idno type="shelfmark">SP 16/335</idno>
                             <msName>Letter from the Bishop of Lincoln to Sir John Lambe</msName>
                         </msIdentifier>
@@ -35644,7 +35662,7 @@ Performance Traditions -->. <lb/> The letter included here was written
                     <msDesc xml:id="BUSPJL">
                         <msIdentifier>
                             <settlement>Kew</settlement>
-                            <repository>The National Archives</repository>
+                            <repository sameAs="#TNA"/>
                             <idno type="shelfmark">SP 16/335</idno>
                             <msName>Letter from Sir John Lambe to the Bishop of Lincoln</msName>
                         </msIdentifier>
@@ -35690,7 +35708,7 @@ Performance Traditions -->. <lb/> The letter included here was written
                     <msDesc xml:id="BUSTSN">
                         <msIdentifier>
                             <settlement>Stony Stratford</settlement>
-                            <repository>Hamilton, Bermuda: Bermuda Archives</repository>
+                            <repository sameAs="#bermuda-archives"/>
                             <idno type="shelfmark">Bermuda Archives 4105 – 003 PA 0307</idno>
                             <msName>Richard Norwood's Confessions</msName>
                         </msIdentifier>
@@ -35756,7 +35774,7 @@ Rolfe   --></ab>
                     <msDesc xml:id="BUTHOR">
                         <msIdentifier>
                             <settlement>Aberystwyth</settlement>
-                            <repository>National Library of Wales</repository>
+                            <repository sameAs="#national-library-of-wales"/>
                             <idno type="shelfmark">NLW MS 5390D</idno>
                             <msName>Salusbury Family Miscellany</msName>
                         </msIdentifier>
@@ -36484,7 +36502,7 @@ include link to  around "finding aid for the Stowe papers"
                     <msDesc xml:id="BUTSTA">
                         <msIdentifier>
                             <settlement>Kew</settlement>
-                            <repository>The National Archives</repository>
+                            <repository sameAs="#TNA"/>
                             <idno type="shelfmark">SP 16/296</idno>
                             <msName>State Papers Domestic, Charles I, Letters and Papers, August 19
                                 to August 31, 1635</msName>
@@ -36590,7 +36608,7 @@ BUSTSN -->.</ab>
                     <msDesc xml:id="BUWICW">
                         <msIdentifier>
                             <settlement>High Wycombe</settlement>
-                            <repository>Buckinghamshire Archives</repository>
+                            <repository sameAs="#buckinghamshire-archives"/>
                             <idno type="shelfmark">PR 234/5/1</idno>
                             <msName>All Saints' Churchwardens' Accounts</msName>
                         </msIdentifier>
