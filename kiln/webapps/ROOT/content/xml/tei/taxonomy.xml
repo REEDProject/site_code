@@ -421,6 +421,9 @@
                         <category xml:id="huntington-library">
                             <catDesc>Huntington Library</catDesc>
                         </category>
+                        <category xml:id="hertfordshire-record-office">
+                            <catDesc>Hertfordshire Record Office</catDesc>
+                        </category>
                         <category xml:id="isle-of-wight-record-office-and-archive">
                             <catDesc>Isle of Wight Record Office and Archive</catDesc>
                         </category>
@@ -35230,7 +35233,7 @@ through U of T library
                     <msDesc xml:id="BUEGIN">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STG CL&amp;I Box 13 (1)</idno>
                             <msName>Inventory of Edward Grenvile of Wotton Underwood</msName>
                         </msIdentifier>
@@ -35816,7 +35819,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTM01">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT Accounts Box 4 (43)</idno>
                             <msName>Temple of Stowe</msName>
                         </msIdentifier>
@@ -35875,7 +35878,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTM02">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT Accounts Box 5 (23)</idno>
                             <msName>Temple of Stowe</msName>
                         </msIdentifier>
@@ -35934,7 +35937,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTM03">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT CL&amp;I Box 1 (11)</idno>
                             <msName>Inventory of John Temple</msName>
                         </msIdentifier>
@@ -35986,7 +35989,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTM04">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT Accounts Box 6 (46)</idno>
                             <msName>Temple of Stowe</msName>
                         </msIdentifier>
@@ -36046,7 +36049,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTM05">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT Accounts Box 6 (47)</idno>
                             <msName>Account of Thomas Temple of Stowe</msName>
                         </msIdentifier>
@@ -36124,7 +36127,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTM06">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT Accounts Box 7 (23)</idno>
                             <msName>Temple of Stowe</msName>
                         </msIdentifier>
@@ -36185,7 +36188,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTEM7">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT Accounts Box 14 (38)</idno>
                             <msName>Temple of Stowe</msName>
                         </msIdentifier>
@@ -36244,7 +36247,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTM08">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT Accounts Box 14 (38)</idno>
                             <msName>Temple of Stowe</msName>
                         </msIdentifier>
@@ -36301,7 +36304,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTM09">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT Accounts Box 16 (31)</idno>
                             <msName>Temple of Stowe</msName>
                         </msIdentifier>
@@ -36361,7 +36364,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTM10">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT Accounts Box 16 (31)</idno>
                             <msName>Temple of Stowe</msName>
                         </msIdentifier>
@@ -36424,7 +36427,7 @@ manuscript now held in the National Library of Wales'  --> – that
                     <msDesc xml:id="BUTM11">
                         <msIdentifier>
                             <settlement>San Marino, California</settlement>
-                            <repository>Huntington Library</repository>
+                            <repository sameAs="#huntington-library"/>
                             <idno type="shelfmark">STT Accounts Box 20 (31)</idno>
                             <msName>Temple of Stowe</msName>
                         </msIdentifier>
